@@ -1,9 +1,6 @@
-# Archshell 🚀
+# Archshell 
 
 **Archshell** provides ready-to-use scripts to set up a **productive and fully customized terminal environment** on **Arch Linux and Arch-based distributions**. Focused on **efficiency over gimmicks**, it automates Zsh, Powerline, fonts, and terminal configurations.
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
 ---
 
 ## Features
